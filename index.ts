@@ -9,3 +9,5 @@ export * from './tools';
 export * from './users';
 export * from './warehouse';
 export * from './stats';
+export * from './payment';
+

@@ -7,6 +7,7 @@ export enum ReservationRequestStatus {
   PICKED_UP = 'picked_up',
   COMPLETED = 'completed',
   CANCELLED = 'cancelled',
+  WAITING_PAYMENT = 'waiting_payment',
 }
 
 export interface Reservation {
