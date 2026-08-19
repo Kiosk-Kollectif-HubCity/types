@@ -12,6 +12,7 @@ export enum ReservationRequestStatus {
 
 export interface Reservation {
   id: string;
+  ref: string;
   tool: Tool;
   renter: User;
   start_date: string;
