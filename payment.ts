@@ -1,4 +1,4 @@
 export enum PaymentProvider {
   FEDAPAY = 'fedapay',
-  STRIPE = 'stripe'
+  STRIPE = 'stripe',
 }
