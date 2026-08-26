@@ -16,6 +16,8 @@ export type ToolPublicInfo = {
   images: string[];
   dayprice: number;
   location?: string;
+  latitude?: number;
+  longitude?: number;
   slug: string;
   owner: UserPublicInfo;
   isCurrentlyAvailable?: boolean;
