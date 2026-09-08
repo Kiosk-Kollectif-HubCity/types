@@ -1,4 +1,3 @@
-import { ApiGlobalResponse } from './ApiGlobalResponse';
 import { PaginatedResult } from './pagination.types';
 import { Reservation } from './reservations';
 import { User } from './users';
