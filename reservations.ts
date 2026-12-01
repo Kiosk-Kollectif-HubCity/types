@@ -1,6 +1,7 @@
 import { Tool } from './tools';
 import { User } from './users';
 import { PaginatedResult } from './pagination.types';
+import type { ReservationFinance } from './finance';
 
 export enum ReservationRequestStatus {
   PENDING = 'pending',
@@ -26,6 +27,7 @@ export interface Reservation {
   end_date: string;
   status: ReservationRequestStatus;
   createdAt: string;
+  finance?: ReservationFinance | null;
 }
 
 export interface ReservationGroup {

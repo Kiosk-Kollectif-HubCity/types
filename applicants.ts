@@ -19,9 +19,8 @@ export interface ApplicantRequest {
 }
 
 export type GetAppplicantToolRentalResponse = PaginatedResult<
-  Reservation & {
+  Omit<Reservation, 'finance'> & {
     days: number;
-    earnings: number;
   }
 > & {
   stats: {
