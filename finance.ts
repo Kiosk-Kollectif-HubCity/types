@@ -51,7 +51,8 @@ export type WithdrawalState =
   | 'processing'
   | 'paid'
   | 'rejected'
-  | 'cancelled';
+  | 'cancelled'
+  | 'failed';
 
 export interface WalletWithdrawal {
   id: string;
@@ -66,6 +67,9 @@ export interface WalletWithdrawal {
   createdAt: string;
   updatedAt: string;
   depositor?: { username: string; email: string };
+  payoutId?: string | null;
+  payoutStatus?: string | null;
+  payoutError?: string | null;
 }
 
 export interface CreateWithdrawalInput {
@@ -75,7 +79,6 @@ export interface CreateWithdrawalInput {
 }
 
 export interface UpdateWithdrawalInput {
-  status: 'processing' | 'paid' | 'rejected';
-  externalReference?: string;
+  status: 'processing' | 'rejected';
   note?: string;
 }

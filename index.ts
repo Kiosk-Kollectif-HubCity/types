@@ -11,3 +11,4 @@ export * from './warehouse';
 export * from './stats';
 export * from './payment';
 export * from './finance';
+export * from './checkout';

@@ -25,6 +25,11 @@ export type ToolPublicInfo = {
 
 export type ToolPublicInfoWithReservations = ToolPublicInfo & {
   reservations: string[][];
+  availability?: {
+    startDate: string;
+    endDate: string;
+    expiresAt: string | null;
+  }[];
 };
 
 export type ToolRequestInfo = {

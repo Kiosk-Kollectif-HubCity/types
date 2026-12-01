@@ -10,6 +10,20 @@ export enum ReservationRequestStatus {
   COMPLETED = 'completed',
   CANCELLED = 'cancelled',
   WAITING_PAYMENT = 'waiting_payment',
+  EXPIRED = 'expired',
+  PAYMENT_FAILED = 'payment_failed',
+}
+
+export interface ReservationLifecycle {
+  paymentConfirmedAt?: string;
+  acceptedAt?: string;
+  pickedUpAt?: string;
+  returnedAt?: string;
+  completedAt?: string;
+  cancelledAt?: string;
+  expiredAt?: string;
+  paymentFailedAt?: string;
+  cancellationReason?: string;
 }
 
 export enum ReservationGroupByField {
@@ -28,6 +42,8 @@ export interface Reservation {
   status: ReservationRequestStatus;
   createdAt: string;
   finance?: ReservationFinance | null;
+  lifecycle?: ReservationLifecycle;
+  paymentNeedsReview?: boolean;
 }
 
 export interface ReservationGroup {
